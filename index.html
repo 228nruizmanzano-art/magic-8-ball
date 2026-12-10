@@ -2,22 +2,43 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Magic 8 Ball</title>
     <link rel="stylesheet" href="style.css">
-    <script src="script.js"></script>
+    <script src="script.js" defer></script>
 </head>
-<body>
-    <div class="ball">
-        <div class="whitesurface">
 
-            <p id="response">8</p>
+<body>
+
+    <div class="container">
+
+        <p class="top-text">✦ THE FUTURE IS IN YOUR HANDS ✦</p>
+
+        <h1>THE MAGIC 8 BALL</h1>
+
+        <p class="subtitle">
+            Ask the universe a question.
+            Let fate decide your answer.
+        </p>
+
+        <div class="ball">
+            <div class="whitesurface">
+                <p id="response">8</p>
+            </div>
         </div>
+
+        <div class="inputfield">
+            <input type="text" id="clear"
+                placeholder="Type your question here...">
+
+            <button id="askme" onclick="myFunction()">
+                Reveal My Future ✦
+            </button>
+        </div>
+
+        <p class="bottom-text">✧ TRUST THE MYSTERY ✧</p>
+
     </div>
-    <div class="inputfield">
-<input type="text" placeholder="Ask Me Anything!" id="clear">
-        <button id="askme" onclick="myFunction()">Enter</button>
-    </div>
+
 </body>
 </html>
